@@ -1,0 +1,22 @@
+Name: Your Full Name
+Phone: 9999999999
+Email: you@example.com
+Current Location: Bengaluru, Karnataka
+Willing to Relocate: Yes (Open to Bengaluru, Hyderabad, Pune, Delhi NCR, or Remote)
+LinkedIn: linkedin.com/in/your-profile
+GitHub: github.com/your-username
+
+Role: Software / AI Engineer
+Total Experience: 1 year
+Current CTC: 4 LPA
+Expected CTC: 8 LPA
+Notice Period: Immediate / 15 days
+Education: B.Tech in Computer Science (2022 - 2026)
+
+Summary:
+Software Engineer experienced in Python, backend APIs, and AI integrations.
+
+Skills:
+- Languages: Python, JavaScript, TypeScript
+- AI/ML: OpenAI API, LLM Agents
+- Backend & Cloud: REST APIs, Docker, Linux, SQL

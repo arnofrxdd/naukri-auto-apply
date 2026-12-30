@@ -1,0 +1,8 @@
+.env
+profile.txt
+.venv/
+browser_profile/
+indeed_browser_profile/
+applied_jobs.json
+__pycache__/
+.DS_Store
